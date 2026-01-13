@@ -1,0 +1,50 @@
+:root {
+    --primary: #1f7a4d;
+    --secondary: #f4c430;
+}
+.bg-primary-custom {
+    background-color: var(--primary);
+}
+.text-primary-custom {
+    color: var(--primary);
+}
+.btn-primary-custom {
+    background-color: var(--primary);
+    color: #fff;
+}
+
+/* ===== PROFIL MODERN ===== */
+.section-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary);
+    background: rgba(31, 122, 77, 0.1);
+    border-radius: 20px;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #222;
+}
+
+/* image card modern */
+.image-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 35px rgba(0,0,0,.12);
+    max-width: 200px;
+    margin-left: auto;
+}
+
+.image-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+
